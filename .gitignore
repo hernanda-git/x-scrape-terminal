@@ -1,0 +1,49 @@
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env/secrets
+.env
+*.pem
+**/blackbox_mcp_settings.json
+
+# Data - sensitive/generated
+data/
+!data/.gitkeep
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+src/**/*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+env/
+
+# Node
+node_modules/
+*.log
+
+# Docker
+docker-compose.override.yaml
+.Dockerfile*
+*Dockerfile*
+.docker/
+
+# Chrome profile - FULLY ignore (sensitive)\ndata/\n**/chrome_profile/\n**/Local State\n**/Preferences\n**/History\n**/Cookies\n**/*.db\n**/Secure Preferences\n**/Login Data*
+
